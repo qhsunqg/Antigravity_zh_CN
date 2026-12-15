@@ -1,12 +1,21 @@
 # coding: utf-8
 import os
 import shutil
+import stat
 
-APP_DIR = os.path.join(os.getenv('LOCALAPPDATA'), 'Programs', 'antigravity')
+APP_DIR = os.path.join(os.getenv('LOCALAPPDATA', ''), 'Programs', 'antigravity')
 RESOURCES_DIR = os.path.join(APP_DIR, "resources")
 ASAR_PATH = os.path.join(RESOURCES_DIR, "app.asar")
 DISABLED_PATH = ASAR_PATH + ".disabled"
 UNPACKED_APP_DIR = os.path.join(RESOURCES_DIR, "app")
+TARGET_VERSION = "2.41.1"
+
+def _handle_remove_readonly(func, path, exc_info):
+    try:
+        os.chmod(path, stat.S_IWRITE)
+        func(path)
+    except Exception:
+        pass
 
 def get_installed_version():
     try:
@@ -14,7 +23,7 @@ def get_installed_version():
         if os.path.exists(pkg_path):
             import json
             with open(pkg_path, "r", encoding="utf-8") as f:
-                return json.load(f).get("version", "2.40.0")
+                return json.load(f).get("version", TARGET_VERSION)
         target_asar = ASAR_PATH if os.path.exists(ASAR_PATH) else DISABLED_PATH
         if os.path.exists(target_asar):
             import struct, json
@@ -25,10 +34,10 @@ def get_installed_version():
                 info = header.get('files', {}).get('package.json')
                 if info:
                     f.seek(8 + size + int(info['offset']))
-                    return json.loads(f.read(int(info['size'])).decode('utf-8')).get("version", "2.40.0")
+                    return json.loads(f.read(int(info['size'])).decode('utf-8')).get("version", TARGET_VERSION)
     except Exception:
         pass
-    return "2.40.0"
+    return TARGET_VERSION
 
 def restore():
     ver = get_installed_version()
@@ -62,7 +71,7 @@ def restore():
     if os.path.exists(UNPACKED_APP_DIR):
         print("[执行] 正在清理解包的汉化目录...")
         try:
-            shutil.rmtree(UNPACKED_APP_DIR, ignore_errors=True)
+            shutil.rmtree(UNPACKED_APP_DIR, onerror=_handle_remove_readonly)
             print("[成功] 已清理解包目录 (resources/app)")
             restored = True
         except Exception as e:
@@ -88,6 +97,6 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"\n[错误] 执行过程中出现异常: {e}")
         print("\n如果问题持续，请访问 GitHub 提交 Issue:")
-        print("https://github.com/MIMICTE/Antigravity-zh-CN/issues")
+        print("https://github.com/qhsunqg/Antigravity_zh_CN/issues")
         input("\n按任意键退出...")
         raise

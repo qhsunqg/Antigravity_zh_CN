@@ -1,0 +1,5 @@
+{
+  "name": "Antigravity 中文汉化补丁工作台",
+  "description": "Antigravity 桌面端 (app.asar) 一键汉化补丁解析、在线测试与还原工具 (migrated from Antigravity_zh_CN)",
+  "requestFramePermissions": []
+}

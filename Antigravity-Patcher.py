@@ -4,10 +4,11 @@ import json
 import re
 import shutil
 
-APP_DIR = os.path.join(os.getenv('LOCALAPPDATA'), 'Programs', 'antigravity')
+APP_DIR = os.path.join(os.getenv('LOCALAPPDATA', ''), 'Programs', 'antigravity')
 RESOURCES_DIR = os.path.join(APP_DIR, "resources")
 ASAR_PATH = os.path.join(RESOURCES_DIR, "app.asar")
 UNPACKED_APP_DIR = os.path.join(RESOURCES_DIR, "app")
+TARGET_VERSION = "2.41.1"
 
 DOM_TRANSLATOR_INJECTION = r"""
 // Antigravity Chinese Localization Engine
@@ -1011,7 +1012,30 @@ DOM_TRANSLATOR_INJECTION = r"""
     "to use Gemini models at API pricing for chats on this computer.": "以便在本机的对话中按 API 定价使用 Gemini 模型。",
     "to use Gemini models at API pricing for chats on this computer": "以便在本机的对话中按 API 定价使用 Gemini 模型",
     "Gemini API Key": "Gemini API 密钥",
-    "Enter API key": "输入 API 密钥"
+    "Enter API key": "输入 API 密钥",
+    // 2.41.1 Additions
+    "Update Ready": "更新已就绪",
+    "Update Ready to Install": "更新已就绪，可以安装",
+    "Install Update": "安装更新",
+    "Skip This Version": "跳过此版本",
+    "Copy Diagnostics": "复制诊断信息",
+    "Reset All Settings": "重置所有设置",
+    "Close Other Tabs": "关闭其他标签页",
+    "Close Tabs to the Right": "关闭右侧标签页",
+    "Close All Tabs": "关闭所有标签页",
+    "Open in New Window": "在新窗口中打开",
+    "Good response": "回答有帮助",
+    "Bad response": "回答需改进",
+    "Copy Response": "复制回复",
+    "Regenerate": "重新生成",
+    "Edit Message": "编辑消息",
+    "Delete Message": "删除消息",
+    "Attach File": "附加文件",
+    "Attach Image": "附加图片",
+    "Voice Input": "语音输入",
+    "Stop Recording": "停止录制",
+    "Focus Mode": "专注模式",
+    "Compact Mode": "紧凑模式"
   };
 
   const coreWords = {
@@ -2471,7 +2495,17 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Genomics': '基因组学',
     'Chemistry': '化学',
     'Structural Biology': '结构生物学',
-    'Scientific Literature': '科学文献'
+    'Scientific Literature': '科学文献',
+    // 2.41.1 Menu Additions
+    'Close Other Tabs': '关闭其他标签页',
+    'Close Tabs to the Right': '关闭右侧标签页',
+    'Close All Tabs': '关闭所有标签页',
+    'Open in New Window': '在新窗口中打开',
+    'Install Update': '安装更新',
+    'Skip This Version': '跳过此版本',
+    'Copy Diagnostics': '复制诊断信息',
+    'Focus Mode': '专注模式',
+    'Compact Mode': '紧凑模式'
   };
   function translateMenu(menuItem) {
     if (!menuItem) return;
@@ -2536,7 +2570,7 @@ def get_installed_version():
         pkg_path = os.path.join(UNPACKED_APP_DIR, "package.json")
         if os.path.exists(pkg_path):
             with open(pkg_path, "r", encoding="utf-8") as f:
-                return json.load(f).get("version", "2.40.0")
+                return json.load(f).get("version", TARGET_VERSION)
         if os.path.exists(ASAR_PATH):
             import struct
             with open(ASAR_PATH, 'rb') as f:
@@ -2546,10 +2580,10 @@ def get_installed_version():
                 info = header.get('files', {}).get('package.json')
                 if info:
                     f.seek(8 + size + int(info['offset']))
-                    return json.loads(f.read(int(info['size'])).decode('utf-8')).get("version", "2.40.0")
+                    return json.loads(f.read(int(info['size'])).decode('utf-8')).get("version", TARGET_VERSION)
     except Exception:
         pass
-    return "2.40.0"
+    return TARGET_VERSION
 
 def apply_patch():
     ver = get_installed_version()
