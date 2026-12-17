@@ -8,7 +8,7 @@ RESOURCES_DIR = os.path.join(APP_DIR, "resources")
 ASAR_PATH = os.path.join(RESOURCES_DIR, "app.asar")
 DISABLED_PATH = ASAR_PATH + ".disabled"
 UNPACKED_APP_DIR = os.path.join(RESOURCES_DIR, "app")
-TARGET_VERSION = "2.41.1"
+TARGET_VERSION = "2.41.2"
 
 def _handle_remove_readonly(func, path, exc_info):
     try:

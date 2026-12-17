@@ -8,7 +8,7 @@ APP_DIR = os.path.join(os.getenv('LOCALAPPDATA', ''), 'Programs', 'antigravity')
 RESOURCES_DIR = os.path.join(APP_DIR, "resources")
 ASAR_PATH = os.path.join(RESOURCES_DIR, "app.asar")
 UNPACKED_APP_DIR = os.path.join(RESOURCES_DIR, "app")
-TARGET_VERSION = "2.41.1"
+TARGET_VERSION = "2.41.2"
 
 DOM_TRANSLATOR_INJECTION = r"""
 // Antigravity Chinese Localization Engine
@@ -451,7 +451,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "App version": "应用版本",
     "App Version": "应用版本",
     "Global": "全局",
-    // Release & Updates (2.23.x - 2.40.0)
+    // Release & Updates (2.23.x - 2.41.2)
     "Release Notes": "版本说明",
     "Release notes": "版本说明",
     "What's New": "新功能与变化",
@@ -459,7 +459,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Changelog": "更新日志",
     "Update Available": "有可用更新",
     "Check for updates": "检查更新",
-    // Customizations & Security Presets (2.23.x - 2.40.0)
+    // Customizations & Security Presets (2.23.x - 2.41.2)
     "Other Customizations": "其他自定义项",
     "Other customizations": "其他自定义项",
     "Every command requires approval.": "每条命令都需要批准。",
@@ -482,7 +482,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Analysis Results": "分析结果",
     "Research Notes": "调研笔记",
     "Experiment Results": "实验结果",
-    // Overview Panel & Customize Sections (2.23.x - 2.40.0)
+    // Overview Panel & Customize Sections (2.23.x - 2.41.2)
     "Customize Sections": "自定义版块",
     "Customize sections": "自定义版块",
     "customize sections": "自定义版块",
@@ -507,7 +507,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Tools Used": "已使用工具",
     "Tools used": "已使用工具",
     "tools used": "已使用工具",
-    // Search & Navigation Tooltips (2.23.x - 2.40.0)
+    // Search & Navigation Tooltips (2.23.x - 2.41.2)
     "Search Conversations Ctrl+K": "搜索对话 Ctrl+K",
     "Search conversations Ctrl+K": "搜索对话 Ctrl+K",
     "Search Conversations ⌘K": "搜索对话 ⌘K",
@@ -536,7 +536,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Go back": "后退",
     "Go Forward": "前进",
     "Go forward": "前进",
-    // Overview Panel & Top Bar Tooltips (2.23.x - 2.40.0)
+    // Overview Panel & Top Bar Tooltips (2.23.x - 2.41.2)
     "Toggle Overview Panel": "切换概览面板",
     "Toggle overview panel": "切换概览面板",
     "Toggle Overview": "切换概览",
@@ -559,7 +559,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "thinking": "思考过程",
     "Analyzed": "已分析",
     "analyzed": "已分析",
-    // Project Selector & Context Menu (2.26.0 - 2.40.0)
+    // Project Selector & Context Menu (2.26.0 - 2.41.2)
     "No Project": "无项目",
     "No project": "无项目",
     "no project": "无项目",
@@ -571,7 +571,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "actions": "操作",
     "Action": "操作",
     "action": "操作",
-    // History Migration Notice (2.26.0 - 2.40.0)
+    // History Migration Notice (2.26.0 - 2.41.2)
     "This page is going away soon": "此页面即将下线",
     "This page is going away soon.": "此页面即将下线。",
     "This page is going away soon!": "此页面即将下线！",
@@ -588,7 +588,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "View archived in the sidebar.": "在侧边栏中查看已归档项。",
     "View archived in the sidebar": "在侧边栏中查看已归档项",
     "View archived": "查看已归档项",
-    // Automations (2.26.0 - 2.40.0)
+    // Automations (2.26.0 - 2.41.2)
     "Create with Prompt": "使用提示词创建",
     "Create with prompt": "使用提示词创建",
     "create with prompt": "使用提示词创建",
@@ -598,7 +598,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Search Automations": "搜索自动化",
     "No automations configured.": "尚未配置自动化。",
     "No automations configured": "尚未配置自动化",
-    // Sidebar Sort & Options Menu (2.26.0 - 2.40.0)
+    // Sidebar Sort & Options Menu (2.26.0 - 2.41.2)
     "Sort Projects": "项目排序",
     "Sort projects": "项目排序",
     "sort projects": "项目排序",
@@ -616,7 +616,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Mark All as Read": "全部标记为已读",
     "Mark all as read": "全部标记为已读",
     "mark all as read": "全部标记为已读",
-    // Permissions & Settings (2.26.0 - 2.40.0)
+    // Permissions & Settings (2.26.0 - 2.41.2)
     "Configure global allowed and denied resource permissions.": "配置全局允许和拒绝的资源权限。",
     "Configure global allowed and denied resource permissions": "配置全局允许和拒绝的资源权限",
     "Permission Preset": "权限预设",
@@ -629,7 +629,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Modified in": "已在",
     "Modified in ": "已在 ",
     "modified in": "已在",
-    // Notifications & Sounds (2.26.0 - 2.40.0)
+    // Notifications & Sounds (2.26.0 - 2.41.2)
     "Manage your notification preferences.": "管理您的通知偏好设置。",
     "Manage your notification preferences": "管理您的通知偏好设置",
     "Enable Notifications for Agent": "启用智能体通知",
@@ -648,7 +648,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "volume": "音量",
     "Set the volume of agent sounds.": "设置智能体提示音的音量。",
     "Set the volume of agent sounds": "设置智能体提示音的音量",
-    // Extensions & Overview Submenu (2.26.0 - 2.40.0)
+    // Extensions & Overview Submenu (2.26.0 - 2.41.2)
     "Extensions": "扩展",
     "extensions": "扩展",
     "Extension": "扩展",
@@ -701,7 +701,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "toggle maximize auxiliary pane": "切换最大化辅助面板",
     "Toggle Terminal": "切换终端",
     "toggle terminal": "切换终端",
-    // 2.40.0 Additions
+    // 2.41.2 Additions
     "No automations yet": "暂无自动化",
     "no automations yet": "暂无自动化",
     "Run a prompt on a schedule, like a morning summary of yesterday's changes. Runs show up here.": "按计划定时运行提示词，例如在早晨对昨日的变更生成摘要。运行记录会在此处显示。",
@@ -752,7 +752,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "toggle side panel": "切换侧边面板",
     "Toggle Maximize Side Panel": "切换最大化侧边面板",
     "toggle maximize side panel": "切换最大化侧边面板",
-    // 2.40.0 Interface & Layout Additions
+    // 2.41.2 Interface & Layout Additions
     "Configure built-in browser, link opening, and browser subagent preferences.": "配置内置浏览器、链接打开方式及浏览器子智能体偏好设置。",
     "Configure built-in browser, link opening, and browser subagent preferences": "配置内置浏览器、链接打开方式及浏览器子智能体偏好设置",
     "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires Google Chrome.": "配置浏览器子智能体（通过 /browser 调用）允许和拒绝访问的 URL。需要 Google Chrome。",
@@ -793,7 +793,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "mute voice speaker": "静音语音扬声器",
     "Chat Layout": "对话布局",
     "chat layout": "对话布局",
-    // 2.40.0 New Additions (Images 1-3)
+    // 2.41.2 New Additions (Images 1-3)
     "Swarm": "蜂群协作 (Swarm)",
     "swarm": "蜂群协作 (Swarm)",
     "System default": "跟随系统",
@@ -810,7 +810,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "pin / unpin conversation": "置顶 / 取消置顶对话",
     "what should we build today": "今天我们要做些什么",
     "what should we build today?": "今天我们要做些什么？",
-    // 2.40.0 UI Additions (Input Box, Permissions, Shortcuts & Search Menu)
+    // 2.41.2 UI Additions (Input Box, Permissions, Shortcuts & Search Menu)
     "Input Box": "输入框",
     "input box": "输入框",
     "Queued messages": "排队消息",
@@ -862,7 +862,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "export as markdown": "导出为 Markdown",
     "Export as HTML": "导出为 HTML",
     "export as html": "导出为 HTML",
-    // 2.40.0 Settings & Model & Browser Additions
+    // 2.41.2 Settings & Model & Browser Additions
     "Prevent sleep": "阻止休眠",
     "prevent sleep": "阻止休眠",
     "Keep in menu bar": "常驻菜单栏",
@@ -883,7 +883,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "browser actuation rules": "浏览器操作规则",
     "Configure allowed and denied URLs for the browser subagent. It runs in the built-in browser, so no separate browser install is needed.": "配置浏览器子智能体允许和拒绝访问的 URL。它在内置浏览器中运行，因此无需另行安装浏览器。",
     "Configure allowed and denied URLs for the browser subagent. It runs in the built-in browser, so no separate browser install is needed": "配置浏览器子智能体允许和拒绝访问的 URL。它在内置浏览器中运行，因此无需另行安装浏览器",
-    // 2.40.0 Model Thinking Effort & Badge Additions
+    // 2.41.2 Model Thinking Effort & Badge Additions
     "Thinking effort": "思考强度",
     "thinking effort": "思考强度",
     "Thinking Effort": "思考强度",
@@ -923,7 +923,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "structural biology": "结构生物学",
     "Scientific Literature": "科学文献",
     "scientific literature": "科学文献",
-    // Customizations & Marketplace UI (2.40.0)
+    // Customizations & Marketplace UI (2.41.2)
     "Marketplace": "插件市场",
     "marketplace": "插件市场",
     "Installed": "已安装",
@@ -963,7 +963,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Connect to Google Workspace, including Docs, Sheets, Slides, Drive, Calendar, and Gmail": "连接到 Google Workspace，包括 Docs、Sheets、Slides、Drive、Calendar 和 Gmail",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": "基于 Google 开发者平台进行构建，包括 Android、Chrome、Gemini 和 Google Cloud。",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud": "基于 Google 开发者平台进行构建，包括 Android、Chrome、Gemini 和 Google Cloud",
-    // Plugin Details & Customizations UI (2.40.0)
+    // Plugin Details & Customizations UI (2.41.2)
     "Added": "已添加",
     "added": "已添加",
     "Context usage": "上下文用量",
@@ -991,7 +991,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "AlphaFold, 3D visualization tools, and protein databases to explore protein structures, sequences, pathways, and drug interactions.": "AlphaFold、3D 可视化工具与蛋白质数据库，用于探索蛋白质结构、序列、通路及药物相互作用。",
     "Search scientific papers, clinical trials, FDA records, and historical texts.": "检索科学论文、临床试验、FDA 安全监管记录及古代文献。",
     "RDKit cheminformatics, reaction and property tools, plus ChEMBL and PubChem, to work with molecules, their properties, and bioactivity data.": "RDKit 化学信息学、反应与性质计算工具，以及 ChEMBL 与 PubChem 数据库，用于分子、理化性质及生物活性分析。",
-    // 2.40.0 Permissions / Orchestrator / API Keys / Limits
+    // 2.41.2 Permissions / Orchestrator / API Keys / Limits
     "Permissions": "权限",
     "Configure what the agent can do in local and remote conversations.": "配置智能体在本地和远程对话中可以执行的操作。",
     "Configure what the agent can do in local and remote conversations": "配置智能体在本地和远程对话中可以执行的操作",
@@ -1013,7 +1013,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     "to use Gemini models at API pricing for chats on this computer": "以便在本机的对话中按 API 定价使用 Gemini 模型",
     "Gemini API Key": "Gemini API 密钥",
     "Enter API key": "输入 API 密钥",
-    // 2.41.1 Additions
+    // 2.41.2 Additions
     "Update Ready": "更新已就绪",
     "Update Ready to Install": "更新已就绪，可以安装",
     "Install Update": "安装更新",
@@ -1035,7 +1035,35 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Voice Input": "语音输入",
     "Stop Recording": "停止录制",
     "Focus Mode": "专注模式",
-    "Compact Mode": "紧凑模式"
+    "Compact Mode": "紧凑模式",
+    // 2.41.2 UI Screenshots Additions
+    "Seasonal touches": "节日装饰",
+    "seasonal touches": "节日装饰",
+    "Small holiday details through Jan 1": "至 1 月 1 日的小型节日细节装饰",
+    "Small holiday details through Jan 1.": "至 1 月 1 日的小型节日细节装饰。",
+    "Context and quota indicator": "上下文与配额指示器",
+    "context and quota indicator": "上下文与配额指示器",
+    "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细及模型配额。",
+    "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细及模型配额",
+    "Side Panel": "侧边面板",
+    "side panel": "侧边面板",
+    "Floating chat input": "悬浮对话输入框",
+    "floating chat input": "悬浮对话输入框",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "当侧边面板最大化时，在底部显示悬浮输入栏。",
+    "Show a floating input bar at the bottom when the side panel is maximized": "当侧边面板最大化时，在底部显示悬浮输入栏",
+    "Search Settings": "搜索设置",
+    "search settings": "搜索设置",
+    "Change…": "更改…",
+    "Browsing data": "浏览数据",
+    "browsing data": "浏览数据",
+    "Clear history, cookies and site data from the built-in browser, or manage cookies for each site.": "清除内置浏览器的历史记录、Cookie 和网站数据，或按网站管理 Cookie。",
+    "Clear history, cookies and site data from the built-in browser, or manage cookies for each site": "清除内置浏览器的历史记录、Cookie 和网站数据，或按网站管理 Cookie",
+    "Manage": "管理",
+    "manage": "管理",
+    "Fork": "派生分支",
+    "fork": "派生分支",
+    "Fork conversation in this folder": "在此文件夹中派生对话分支",
+    "Fork conversation in this folder.": "在此文件夹中派生对话分支。"
   };
 
   const coreWords = {
@@ -1106,7 +1134,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^Toggle Terminal$/i))) {
       return text.replace(trimmed, "切换终端");
     }
-    // 2.40.0 Regex
+    // 2.41.2 Regex
     if ((m = trimmed.match(/^(?:Hi|Hello)\s+([^,]+),\s+what can we get done today\??$/i))) {
       return text.replace(trimmed, "您好 " + m[1] + "，今天我们可以做些什么？");
     }
@@ -1194,7 +1222,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^System default$/i))) {
       return text.replace(trimmed, "跟随系统");
     }
-    // 2.40.0 Regex Additions
+    // 2.41.2 Regex Additions
     if ((m = trimmed.match(/^Tool permissions(?:\s+(\d+))?$/i))) {
       return text.replace(trimmed, m[1] ? "工具权限 " + m[1] : "工具权限");
     }
@@ -1258,7 +1286,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^Export as (Markdown|HTML)$/i))) {
       return text.replace(trimmed, "导出为 " + m[1]);
     }
-    // 2.40.0 Regex Additions
+    // 2.41.2 Regex Additions
     if ((m = trimmed.match(/^Prevent sleep$/i))) {
       return text.replace(trimmed, "阻止休眠");
     }
@@ -1286,7 +1314,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^Browser actuation rules$/i))) {
       return text.replace(trimmed, "浏览器操作规则");
     }
-    // 2.40.0 Thinking Effort & Badges
+    // 2.41.2 Thinking Effort & Badges
     if ((m = trimmed.match(/^Thinking effort$/i))) {
       return text.replace(trimmed, "思考强度");
     }
@@ -1703,7 +1731,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if (text.indexOf("Next Aux Pane Tab") !== -1) {
       text = text.replace(/Next Aux Pane Tab/g, "下一个辅助面板标签");
     }
-    // 2.40.0 Side Panel & Automations & Greeting
+    // 2.41.2 Side Panel & Automations & Greeting
     if (text.indexOf("what can we get done today") !== -1) {
       text = text.replace(/(?:Hi|Hello)\s+([^,]+),\s+what can we get done today\??/gi, "您好 $1，今天我们可以做些什么？");
       text = text.replace(/what can we get done today\??/gi, "今天我们可以做些什么？");
@@ -1760,7 +1788,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if (text.indexOf("Search shortcuts") !== -1) {
       text = text.replace(/Search shortcuts(?:\.\.\.)?/gi, "搜索快捷键...");
     }
-    // 2.40.0 Browser Subagent, Layout & Voice
+    // 2.41.2 Browser Subagent, Layout & Voice
     if (text.indexOf("Configure built-in browser") !== -1) {
       text = text.replace(/Configure built-in browser, link opening, and browser subagent preferences\.?/gi, "配置内置浏览器、链接打开方式及浏览器子智能体偏好设置。");
     }
@@ -1796,7 +1824,7 @@ DOM_TRANSLATOR_INJECTION = r"""
     if (text.indexOf("System default") !== -1) {
       text = text.replace(/System default/g, "跟随系统");
     }
-    // 2.40.0 Input Box & Permissions & Shortcuts & Search Menu
+    // 2.41.2 Input Box & Permissions & Shortcuts & Search Menu
     if (text.indexOf("Choose which key sends a message in the chat composer") !== -1) {
       text = text.replace(/Choose which key sends a message in the chat composer\.?/gi, "选择在对话编辑框中发送消息的按键。");
     }
@@ -1816,7 +1844,7 @@ DOM_TRANSLATOR_INJECTION = r"""
         return num ? "网络访问规则 " + num : "网络访问规则";
       });
     }
-    // 2.40.0 Model Thinking Effort & Badges
+    // 2.41.2 Model Thinking Effort & Badges
     if (text.indexOf("Controls how much time and quota the model spends reasoning before responding") !== -1) {
       text = text.replace(/Controls how much time and quota the model spends reasoning before responding\. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use\.?/gi, "控制模型在响应前花费在推理上的时间和配额。较高的强度可以提高解决复杂难题的准确率，但代价是响应更慢且消耗更多配额。");
     }
@@ -2275,6 +2303,39 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^Version ([\d\.]+(-\w+)?)$/))) {
       return text.replace(trimmed, "版本 v" + m[1]);
     }
+    if ((m = trimmed.match(/^Change(?:\.\.\.|…)$/i))) {
+      return text.replace(trimmed, "更改...");
+    }
+    if ((m = trimmed.match(/^Seasonal touches$/i))) {
+      return text.replace(trimmed, "节日装饰");
+    }
+    if ((m = trimmed.match(/^Small holiday details through (.+)$/i))) {
+      return text.replace(trimmed, "至 " + m[1] + " 的小型节日细节装饰");
+    }
+    if ((m = trimmed.match(/^Context and quota indicator$/i))) {
+      return text.replace(trimmed, "上下文与配额指示器");
+    }
+    if ((m = trimmed.match(/^Side Panel$/i))) {
+      return text.replace(trimmed, "侧边面板");
+    }
+    if ((m = trimmed.match(/^Floating chat input$/i))) {
+      return text.replace(trimmed, "悬浮对话输入框");
+    }
+    if ((m = trimmed.match(/^Search Settings$/i))) {
+      return text.replace(trimmed, "搜索设置");
+    }
+    if ((m = trimmed.match(/^Browsing data$/i))) {
+      return text.replace(trimmed, "浏览数据");
+    }
+    if ((m = trimmed.match(/^Manage$/i))) {
+      return text.replace(trimmed, "管理");
+    }
+    if ((m = trimmed.match(/^Fork$/i))) {
+      return text.replace(trimmed, "派生分支");
+    }
+    if ((m = trimmed.match(/^Fork conversation in this folder$/i))) {
+      return text.replace(trimmed, "在此文件夹中派生对话分支");
+    }
     if ((m = trimmed.match(/^(\d+)s$/))) {
       return text.replace(trimmed, m[1] + "秒前");
     }
@@ -2407,7 +2468,7 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Show Less': '收起', 'Add Folder': '添加文件夹', '+ Add Folder': '+ 添加文件夹',
     'View Usage': '查看用量', 'Release Notes': '版本说明', "What's New": '新功能与变化',
     'Turbo': '极速模式', 'Use Global Settings': '使用全局设置', 'Local': '本地',
-    // Customize Sections & Overview Panel (2.23.x - 2.40.0)
+    // Customize Sections & Overview Panel (2.23.x - 2.41.2)
     'Customize Sections': '自定义版块', 'Customize sections': '自定义版块',
     'Subagents': '子智能体', 'Background Tasks': '后台任务', 'Goals': '目标',
     'Documents': '文档', 'Artifacts': '工件', 'Links': '链接',
@@ -2421,13 +2482,13 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Toggle Overview Panel': '切换概览面板', 'Toggle overview panel': '切换概览面板',
     'Toggle Artifacts Panel': '切换工件面板', 'Toggle Review Panel': '切换审阅面板',
     'Overview Panel': '概览面板', 'Toggle Panel': '切换面板',
-    // 2.26.0 - 2.40.0 Menus & Dropdown Options
+    // 2.26.0 - 2.41.2 Menus & Dropdown Options
     'No Project': '无项目', 'Mentions': '提及', 'Actions': '操作',
     'Sort Projects': '项目排序', 'Custom Order': '自定义顺序',
     'Display': '显示', 'Auto Pin': '自动置顶', 'Archived Only': '仅已归档',
     'Mark All as Read': '全部标记为已读', 'Mark all as read': '全部标记为已读',
     'Create with Prompt': '使用提示词创建',
-    // 2.26.0 - 2.40.0 Items
+    // 2.26.0 - 2.41.2 Items
     'Permission Preset': '权限预设',
     'Auto (Preview)': '自动 (预览版)',
     'Automatically decide if commands run.': '自动决定是否运行命令。',
@@ -2438,7 +2499,7 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Enable Notifications for Agent': '启用智能体通知',
     'Enable Sounds for Agent': '启用智能体声音',
     'Sound': '声音', 'Sounds': '声音', 'Volume': '音量',
-    // Browser, Feedback & Shortcuts (2.28.0 - 2.40.0)
+    // Browser, Feedback & Shortcuts (2.28.0 - 2.41.2)
     'Built-in Browser': '内置浏览器', 'External Browser': '外部浏览器',
     'Open Links In': '打开链接方式', 'Browser Subagent': '浏览器子智能体',
     'Give Feedback': '提供反馈', 'Remote Control Issue': '远程控制问题',
@@ -2449,7 +2510,7 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Archive This Conversation': '归档此对话',
     'Toggle Maximize Auxiliary Pane': '切换最大化辅助面板',
     'Toggle Terminal': '切换终端',
-    // 2.40.0 Side Panel & Settings
+    // 2.41.2 Side Panel & Settings
     'Previous Side Panel Tab': '上一个侧边面板标签', 'Next Side Panel Tab': '下一个侧边面板标签',
     'Toggle Side Panel': '切换侧边面板', 'Toggle Maximize Side Panel': '切换最大化侧边面板',
     'Search Shortcuts': '搜索快捷键', 'Voice Mode': '语音模式', 'Download Location': '下载位置',
@@ -2496,7 +2557,7 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Chemistry': '化学',
     'Structural Biology': '结构生物学',
     'Scientific Literature': '科学文献',
-    // 2.41.1 Menu Additions
+    // 2.41.2 Menu Additions
     'Close Other Tabs': '关闭其他标签页',
     'Close Tabs to the Right': '关闭右侧标签页',
     'Close All Tabs': '关闭所有标签页',
@@ -2505,7 +2566,12 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Skip This Version': '跳过此版本',
     'Copy Diagnostics': '复制诊断信息',
     'Focus Mode': '专注模式',
-    'Compact Mode': '紧凑模式'
+    'Compact Mode': '紧凑模式',
+    'Search Settings': '搜索设置',
+    'Side Panel': '侧边面板',
+    'Fork': '派生分支',
+    'Fork conversation in this folder': '在此文件夹中派生对话分支',
+    'Manage': '管理'
   };
   function translateMenu(menuItem) {
     if (!menuItem) return;
