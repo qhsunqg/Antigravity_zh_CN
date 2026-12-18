@@ -1063,7 +1063,28 @@ DOM_TRANSLATOR_INJECTION = r"""
     "Fork": "派生分支",
     "fork": "派生分支",
     "Fork conversation in this folder": "在此文件夹中派生对话分支",
-    "Fork conversation in this folder.": "在此文件夹中派生对话分支。"
+    "Fork conversation in this folder.": "在此文件夹中派生对话分支。",
+    // 2.42.0 Settings Additions
+    "PREFERENCES": "偏好设置",
+    "Preferences": "偏好设置",
+    "preferences": "偏好设置",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "配置界面布局、对话输入、应用行为和工作区默认设置。",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults": "配置界面布局、对话输入、应用行为和工作区默认设置",
+    "Environments": "环境",
+    "environments": "环境",
+    "Configure remote control, network secrets, environment variables, and runtime settings for your local and remote environments.": "配置本地和远程环境的远程控制、网络密钥、环境变量及运行时设置。",
+    "Configure remote control, network secrets, environment variables, and runtime settings for your local and remote environments": "配置本地和远程环境的远程控制、网络密钥、环境变量及运行时设置",
+    "Configure voice mode and speech dictation preferences.": "配置语音模式和语音听写偏好设置。",
+    "Configure voice mode and speech dictation preferences": "配置语音模式和语音听写偏好设置",
+    "Device name": "设备名称",
+    "Device Name": "设备名称",
+    "device name": "设备名称",
+    "Scan the code to open this device in Remote Control, or copy link.": "扫描二维码在远程控制中打开此设备，或复制链接。",
+    "Scan the code to open this device in Remote Control, or copy link": "扫描二维码在远程控制中打开此设备，或复制链接",
+    "Scan the code to open this device in Remote Control, or": "扫描二维码在远程控制中打开此设备，或",
+    "copy link": "复制链接",
+    "Copy link": "复制链接",
+    "Copy Link": "复制链接"
   };
 
   const coreWords = {
@@ -1289,6 +1310,18 @@ DOM_TRANSLATOR_INJECTION = r"""
     // 2.42.0 Regex Additions
     if ((m = trimmed.match(/^Prevent sleep$/i))) {
       return text.replace(trimmed, "阻止休眠");
+    }
+    if ((m = trimmed.match(/^Device name$/i))) {
+      return text.replace(trimmed, "设备名称");
+    }
+    if ((m = trimmed.match(/^Scan the code to open this device in Remote Control, or copy link\.?$/i))) {
+      return text.replace(trimmed, "扫描二维码在远程控制中打开此设备，或复制链接。");
+    }
+    if ((m = trimmed.match(/^Scan the code to open this device in Remote Control, or$/i))) {
+      return text.replace(trimmed, "扫描二维码在远程控制中打开此设备，或");
+    }
+    if ((m = trimmed.match(/^copy link$/i))) {
+      return text.replace(trimmed, "复制链接");
     }
     if ((m = trimmed.match(/^Keep in menu bar$/i))) {
       return text.replace(trimmed, "常驻菜单栏");
@@ -2336,6 +2369,21 @@ DOM_TRANSLATOR_INJECTION = r"""
     if ((m = trimmed.match(/^Fork conversation in this folder$/i))) {
       return text.replace(trimmed, "在此文件夹中派生对话分支");
     }
+    if ((m = trimmed.match(/^Preferences$/i))) {
+      return text.replace(trimmed, "偏好设置");
+    }
+    if ((m = trimmed.match(/^Environments$/i))) {
+      return text.replace(trimmed, "环境");
+    }
+    if ((m = trimmed.match(/^Configure your interface layout, chat input, application behavior, and workspace defaults\.?$/i))) {
+      return text.replace(trimmed, "配置界面布局、对话输入、应用行为和工作区默认设置。");
+    }
+    if ((m = trimmed.match(/^Configure remote control, network secrets, environment variables, and runtime settings for your local and remote environments\.?$/i))) {
+      return text.replace(trimmed, "配置本地和远程环境的远程控制、网络密钥、环境变量及运行时设置。");
+    }
+    if ((m = trimmed.match(/^Configure voice mode and speech dictation preferences\.?$/i))) {
+      return text.replace(trimmed, "配置语音模式和语音听写偏好设置。");
+    }
     if ((m = trimmed.match(/^(\d+)s$/))) {
       return text.replace(trimmed, m[1] + "秒前");
     }
@@ -2571,7 +2619,9 @@ MENU_TRANSLATOR_INJECTION = r"""
     'Side Panel': '侧边面板',
     'Fork': '派生分支',
     'Fork conversation in this folder': '在此文件夹中派生对话分支',
-    'Manage': '管理'
+    'Manage': '管理',
+    'Preferences': '偏好设置',
+    'Environments': '环境'
   };
   function translateMenu(menuItem) {
     if (!menuItem) return;
